@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.quiz-box {
+  width: 90%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.quiz-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quiz-header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.quiz-header img {
+  width: 200px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.question-area {
+  flex: 1;
+}
+
+.progress {
+  text-align: right;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.question {
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+.options label {
+  display: block;
+  background: rgba(0,0,0,0.4);
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.options label:hover {
+  background: rgba(255,255,255,0.2);
+  transform: scale(1.02);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff9800, #ff5722);
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.result {
+  text-align: center;
+  font-size: 26px;
+}
